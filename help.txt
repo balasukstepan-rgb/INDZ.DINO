@@ -1,0 +1,9 @@
+python -m pip install pygame-ce установити гру
+
+Якщо вже встановлена звичайна pygame і він конфліктує: python -m pip uninstall pygame
+														python -m pip install pygame-ce
+														
+												
+якщо файл dino.py лежить, наприклад, у C:\Users\gamey\Desktop\dino.py, то в командному рядку треба спочатку перейти в цю папку:
+cd C:\Users\gamey\Desktop або напряму python "C:\Users\gamey\Desktop\dino.py"
+запуск- python dino.py
